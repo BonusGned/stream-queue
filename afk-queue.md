@@ -12,7 +12,7 @@
 - [x] Lil Peep: всё для всех
 - [x] Паприка [Аниме]
 - [x] Апгрейд
-- [ ] Алита: Боевой ангел
-- [ ] [Courier - Episode 1 (2020)](https://www.youtube.com/watch?v=RgiiFHcorJc)
-- [ ] Головоломка
+- [x] Алита: Боевой ангел
+- [x] Головоломка
+- [x] [Courier - Episode 1 (2020)](https://www.youtube.com/watch?v=RgiiFHcorJc)
 # $$$ VIP ОЧЕРЕДЬ $$$
