@@ -2,7 +2,6 @@
 - [x] -  **уже выполнено**
 - [ ] - **ждет своего часа**
 
-
 # Основная очередь
 - [x] [The Legend of Zelda: Ocarina Of Time](https://backloggd.com/games/the-legend-of-zelda-ocarina-of-time/)
 - [x] [Ultimate Spider-Man](https://backloggd.com/games/ultimate-spider-man/)
@@ -11,6 +10,6 @@
 - [x] [Winx Club 2005](https://backloggd.com/games/winx-club/)
 - [x] [Undertale](https://backloggd.com/games/undertale/)
 - [ ] [Bully: Scholarship Edition](https://backloggd.com/games/bully-scholarship-edition/)
-
+- [ ] [Marvel Spider-Man: Miles Morales](https://backloggd.com/games/marvels-spider-man-miles-morales/)
 
 # $$$ VIP ОЧЕРЕДЬ $$$
