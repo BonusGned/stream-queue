@@ -17,4 +17,5 @@
 - [x] [Courier - Episode 1 (2020)](https://www.youtube.com/watch?v=RgiiFHcorJc)
 - [x] Брат 2
 - [x] Баффало 66
+- [ ] Крепкий орешек
 # $$$ VIP ОЧЕРЕДЬ $$$
