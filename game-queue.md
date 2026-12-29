@@ -10,6 +10,6 @@
 - [x] [Winx Club 2005](https://backloggd.com/games/winx-club/)
 - [x] [Undertale](https://backloggd.com/games/undertale/)
 - [x] [Bully: Scholarship Edition](https://backloggd.com/games/bully-scholarship-edition/)
-- [ ] [Marvel Spider-Man: Miles Morales](https://backloggd.com/games/marvels-spider-man-miles-morales/)
+- [x] [Marvel Spider-Man: Miles Morales](https://backloggd.com/games/marvels-spider-man-miles-morales/)
 
 # $$$ VIP ОЧЕРЕДЬ $$$
